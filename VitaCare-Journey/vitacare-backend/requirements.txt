@@ -1,0 +1,11 @@
+# Core AI SDK - manages all web framework and AI dependencies
+google-adk==1.18.0
+
+# Google Cloud TTS
+google-cloud-texttospeech==2.24.0
+
+# Utilities
+python-dotenv==1.0.1
+redis==5.2.1
+Pillow>=10.0.0
+requests>=2.31.0

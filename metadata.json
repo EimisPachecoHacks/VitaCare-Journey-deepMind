@@ -1,0 +1,9 @@
+
+{
+  "name": "VitaCare Journey",
+  "description": "A premium clinical AI application for aesthetic and surgical clinics to visualize expected outcomes and patient recovery journeys.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
